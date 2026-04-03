@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Exploration Hub</title>
+  <meta name="description" content="An immersive cinematic hub for human space exploration - Artemis, Mars, SpaceX & beyond." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Starfield Canvas -->
+  <canvas id="starfield"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">SPACE<span class="accent">HUB</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#artemis" class="nav-link">Artemis II</a></li>
+        <li><a href="#mars" class="nav-link">Mars & SpaceX</a></li>
+        <li><a href="#simulation" class="nav-link">Simulation</a></li>
+        <li><a href="#resources" class="nav-link">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SECTION 1: Hero / Introduction -->
+  <section id="hero" class="section hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in">
+      <p class="hero-tagline">THE NEXT FRONTIER</p>
+      <h1 class="hero-title">
+        Explore the <span class="glow-text">Cosmos</span>
+      </h1>
+      <p class="hero-description">
+        For millennia, humanity has gazed at the stars with wonder. Today, we stand at the threshold of a new era — 
+        one where interplanetary travel, lunar bases, and Mars colonies are no longer science fiction, but engineering challenges 
+        we are actively solving. Space exploration isn't just about discovery; it's about ensuring the survival and flourishing 
+        of our species across the cosmos. The universe is calling — and we must answer.
+      </p>
+      <div class="hero-buttons">
+        <a href="#artemis" class="btn btn-primary">Begin the Journey</a>
+        <a href="#simulation" class="btn btn-outline">Interactive Sim</a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+        <p>Scroll to explore</p>
+      </div>
+    </div>
+    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1083301/2026-04-02/ce2e1ab0-8760-46c1-97a5-eea1a336a70c.png" alt="Deep space background" class="hero-bg-image" />
+  </section>
+
+  <!-- SECTION 2: Artemis II Mission -->
+  <section id="artemis" class="section artemis-section">
+    <div class="section-bg-overlay"></div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">NASA'S BOLD RETURN</p>
+        <h2 class="section-title">Artemis II <span class="glow-text">Mission</span></h2>
+        <p class="section-subtitle">Humanity's next giant leap — sending astronauts around the Moon and back, paving the way for a sustained lunar presence.</p>
+      </div>
+
+      <div class="artemis-grid">
+        <div class="artemis-image-card fade-in">
+          <img src="https://mgx-backend-cdn.metadl.com/generate/images/1083301/2026-04-02/f9c2dc41-c830-4bf3-8a5a-f4a6456ca89c.png" alt="Artemis II Mission" class="artemis-img" />
+          <div class="image-overlay">
+            <span>Orion Spacecraft — Lunar Flyby</span>
+          </div>
+        </div>
+
+        <div class="artemis-info fade-in">
+          <div class="info-card">
+            <div class="info-icon">🌙</div>
+            <h3>Mission Overview</h3>
+            <p>Artemis II will be the first crewed mission on NASA's Space Launch System (SLS) rocket and Orion spacecraft. The four-person crew will travel approximately 6,400 miles beyond the far side of the Moon before returning to Earth — the farthest humans have traveled into space in over 50 years.</p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card fade-in">
+              <span class="stat-number" data-target="4">0</span>
+              <span class="stat-label">Astronauts</span>
+            </div>
+            <div class="stat-card fade-in">
+              <span class="stat-number" data-target="10">0</span>
+              <span class="stat-label">Day Mission</span>
+            </div>
+            <div class="stat-card fade-in">
+              <span class="stat-number" data-target="6400">0</span>
+              <span class="stat-label">Miles Beyond Moon</span>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">🔬</div>
+            <h3>Key Objectives</h3>
+            <ul class="objectives-list">
+              <li>Test Orion's life support systems with crew aboard</li>
+              <li>Demonstrate crew operations in deep space</li>
+              <li>Validate SLS performance for future Artemis missions</li>
+              <li>Pave the way for the first woman and person of color on the Moon</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Placeholder -->
+      <div class="video-container fade-in">
+        <div class="video-placeholder">
+          <div class="play-button">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"></polygon></svg>
+          </div>
+          <p>Watch: Artemis II Mission Overview</p>
+          <span class="video-note">Embedded video placeholder — Click to explore on NASA.gov</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Mars & SpaceX -->
+  <section id="mars" class="section mars-section">
+    <div class="section-bg-overlay"></div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">THE RED PLANET AWAITS</p>
+        <h2 class="section-title">Mars & <span class="glow-text">SpaceX</span></h2>
+        <p class="section-subtitle">Elon Musk's vision to make humanity multi-planetary — and the revolutionary Terrafab concept that could build our future on Mars.</p>
+      </div>
+
+      <div class="mars-grid">
+        <div class="mars-content fade-in">
+          <div class="mars-card">
+            <h3>🔴 The Mars Plan</h3>
+            <p>SpaceX's Starship — the most powerful rocket ever built — is designed to carry up to 100 passengers to Mars. Musk envisions a self-sustaining city of one million people on Mars by 2050, with regular cargo and crew flights establishing infrastructure, agriculture, and industry on the Red Planet.</p>
+          </div>
+          <div class="mars-card">
+            <h3>🏭 Terrafab: Autonomous Factories</h3>
+            <p>The Terrafab concept represents a paradigm shift in space colonization. Instead of shipping pre-built habitats, autonomous robotic factories would land on Mars and begin constructing habitats, solar arrays, and life support systems using local Martian resources (ISRU). These self-replicating factories could prepare entire settlements before humans even arrive.</p>
+          </div>
+        </div>
+
+        <div class="mars-image-section fade-in">
+          <img src="https://mgx-backend-cdn.metadl.com/generate/images/1083301/2026-04-02/9782ce84-8c16-4e06-9e53-776823574413.png" alt="Mars Colony Concept" class="mars-img" />
+          <div class="image-overlay">
+            <span>Mars Colony — Terrafab Vision</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terrafab Interactive Diagram -->
+      <div class="terrafab-section fade-in">
+        <h3 class="terrafab-title">Terrafab Factory Components</h3>
+        <div class="terrafab-diagram">
+          <img src="https://mgx-backend-cdn.metadl.com/generate/images/1083301/2026-04-02/42c254a9-ffb1-4040-8a11-d043bb6e29f4.png" alt="Terrafab Factory Diagram" class="terrafab-img" />
+          <div class="tooltip-hotspot" style="top:20%;left:25%" data-tooltip="Solar Array Hub: Deploys and maintains solar panels for continuous power generation on Mars surface.">
+            <span class="hotspot-pulse"></span>
+          </div>
+          <div class="tooltip-hotspot" style="top:45%;left:50%" data-tooltip="Central Assembly Core: The brain of Terrafab — coordinates robotic arms to assemble habitat modules from raw materials.">
+            <span class="hotspot-pulse"></span>
+          </div>
+          <div class="tooltip-hotspot" style="top:35%;left:75%" data-tooltip="ISRU Processor: Extracts water, oxygen, and building materials from Martian regolith using chemical processing.">
+            <span class="hotspot-pulse"></span>
+          </div>
+          <div class="tooltip-hotspot" style="top:70%;left:35%" data-tooltip="Habitat Printer: 3D-prints pressurized living quarters using Martian concrete (regolith + polymer binder).">
+            <span class="hotspot-pulse"></span>
+          </div>
+          <div class="tooltip-hotspot" style="top:65%;left:65%" data-tooltip="Logistics Rover Bay: Autonomous rovers transport materials between extraction sites and the factory.">
+            <span class="hotspot-pulse"></span>
+          </div>
+        </div>
+        <p class="terrafab-hint">💡 Hover over the glowing points to learn about each component</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Interactive Simulation -->
+  <section id="simulation" class="section simulation-section">
+    <div class="section-bg-overlay"></div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">HANDS-ON EXPERIENCE</p>
+        <h2 class="section-title">Interactive <span class="glow-text">Simulation</span></h2>
+        <p class="section-subtitle">Explore the cosmos through interactive animations — orbit Mars, watch satellites, and witness autonomous factory assembly.</p>
+      </div>
+
+      <div class="sim-grid">
+        <!-- Mars Globe -->
+        <div class="sim-card fade-in">
+          <h3>🌍 Rotating Mars</h3>
+          <div class="sim-canvas-wrapper">
+            <canvas id="marsCanvas" width="300" height="300"></canvas>
+          </div>
+          <p class="sim-desc">Watch Mars rotate in real-time. Drag to change viewing angle.</p>
+        </div>
+
+        <!-- Orbiting Satellites -->
+        <div class="sim-card fade-in">
+          <h3>🛰️ Orbital Mechanics</h3>
+          <div class="sim-canvas-wrapper">
+            <canvas id="orbitCanvas" width="300" height="300"></canvas>
+          </div>
+          <p class="sim-desc">Satellites orbiting Mars — click to add more satellites to the system.</p>
+        </div>
+
+        <!-- Factory Assembly -->
+        <div class="sim-card fade-in">
+          <h3>🏗️ Factory Assembly</h3>
+          <div class="sim-canvas-wrapper">
+            <canvas id="factoryCanvas" width="300" height="300"></canvas>
+          </div>
+          <p class="sim-desc">Watch the Terrafab factory autonomously assemble a habitat module.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Resources / Learn More -->
+  <section id="resources" class="section resources-section">
+    <div class="section-bg-overlay"></div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">DIVE DEEPER</p>
+        <h2 class="section-title">Resources & <span class="glow-text">Learn More</span></h2>
+        <p class="section-subtitle">Explore these curated links to expand your knowledge of space exploration.</p>
+      </div>
+
+      <div class="resources-grid">
+        <a href="https://www.nasa.gov" target="_blank" rel="noopener" class="resource-card fade-in">
+          <div class="resource-icon">🚀</div>
+          <h3>NASA</h3>
+          <p>Official portal for NASA missions, research, and discoveries.</p>
+          <span class="resource-link">Visit NASA →</span>
+        </a>
+        <a href="https://www.isro.gov.in" target="_blank" rel="noopener" class="resource-card fade-in">
+          <div class="resource-icon">🇮🇳</div>
+          <h3>ISRO</h3>
+          <p>India's space agency — Chandrayaan, Mangalyaan, and beyond.</p>
+          <span class="resource-link">Visit ISRO →</span>
+        </a>
+        <a href="https://www.spacex.com" target="_blank" rel="noopener" class="resource-card fade-in">
+          <div class="resource-icon">🛸</div>
+          <h3>SpaceX</h3>
+          <p>Starship, Falcon, and the mission to make life multi-planetary.</p>
+          <span class="resource-link">Visit SpaceX →</span>
+        </a>
+        <a href="https://eyes.nasa.gov" target="_blank" rel="noopener" class="resource-card fade-in">
+          <div class="resource-icon">👁️</div>
+          <h3>NASA Eyes</h3>
+          <p>3D interactive space simulator — explore the solar system in real-time.</p>
+          <span class="resource-link">Launch Simulator →</span>
+        </a>
+        <a href="https://www.youtube.com/nasa" target="_blank" rel="noopener" class="resource-card fade-in">
+          <div class="resource-icon">🎬</div>
+          <h3>NASA YouTube</h3>
+          <p>Educational videos, mission coverage, and stunning space footage.</p>
+          <span class="resource-link">Watch Videos →</span>
+        </a>
+        <a href="https://mars.nasa.gov" target="_blank" rel="noopener" class="resource-card fade-in">
+          <div class="resource-icon">🔴</div>
+          <h3>Mars Exploration</h3>
+          <p>Everything about Mars — rovers, data, and future mission plans.</p>
+          <span class="resource-link">Explore Mars →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: Footer / QR Code -->
+  <footer id="footer" class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-icon">🚀</span>
+          <span class="logo-text">SPACE<span class="accent">HUB</span></span>
+          <p class="footer-tagline">Your gateway to the cosmos. Explore, learn, and dream beyond the stars.</p>
+        </div>
+
+        <div class="footer-qr">
+          <div class="qr-placeholder">
+            <div class="qr-code">
+              <svg viewBox="0 0 100 100" width="120" height="120">
+                <rect width="100" height="100" fill="#fff" rx="4"/>
+                <rect x="10" y="10" width="25" height="25" fill="#0a0b1e" rx="2"/>
+                <rect x="65" y="10" width="25" height="25" fill="#0a0b1e" rx="2"/>
+                <rect x="10" y="65" width="25" height="25" fill="#0a0b1e" rx="2"/>
+                <rect x="15" y="15" width="15" height="15" fill="#00d4ff" rx="1"/>
+                <rect x="70" y="15" width="15" height="15" fill="#00d4ff" rx="1"/>
+                <rect x="15" y="70" width="15" height="15" fill="#00d4ff" rx="1"/>
+                <rect x="40" y="10" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="50" y="10" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="40" y="20" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="45" y="25" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="55" y="20" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="40" y="40" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="50" y="45" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="45" y="50" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="55" y="55" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="65" y="45" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="75" y="50" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="70" y="65" width="15" height="15" fill="#ff00ff" rx="1"/>
+                <rect x="45" y="65" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="55" y="70" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="45" y="80" width="5" height="5" fill="#0a0b1e"/>
+                <rect x="55" y="85" width="5" height="5" fill="#0a0b1e"/>
+              </svg>
+            </div>
+            <p>Scan to visit SpaceHub</p>
+          </div>
+        </div>
+
+        <div class="footer-social">
+          <h4>Connect</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 SpaceHub. All rights reserved. Built with passion for the cosmos.</p>
+        <p class="footer-note">This is an educational project. All trademarks belong to their respective owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
